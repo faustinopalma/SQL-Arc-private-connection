@@ -274,7 +274,7 @@ def architecture(icons, v):
     d.arrow([(840, 486), (1128, 486), (1128, 608), (1170, 608)], 'green', 'Private Link', (1000, 480))
     d.arrow([(342, 430), (440, 430), (440, 581), (598, 581)], 'orange', ['DNS 53', 'Arc zones'], (520, 565 - 15))
     d.arrow([(840, 581), (860, 581)], 'orange')
-    d.arrow([(908, 228), (925, 228), (925, 316), (940, 316)], 'gray', dash='4 3', width=1.6)
+    d.arrow([(908, 262), (925, 262), (925, 316), (940, 316)], 'gray', dash='4 3', width=1.6)
 
     d.legend(40, 790, [('green', None, 'Arc endpoints through the private endpoint'),
                        ('blue', None, 'Other endpoints through the explicit proxy'),

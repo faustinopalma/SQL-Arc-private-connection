@@ -181,7 +181,7 @@
 <rect x="486.0" y="552.5" width="68.0" height="17.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
 <text x="520" y="565" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#ca5010" text-anchor="middle">Arc zones</text>
 <path d="M 840,581 L 860,581" fill="none" stroke="#ca5010" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#end-orange)"/>
-<path d="M 908,228 L 925,228 L 925,316 L 940,316" fill="none" stroke="#7a7a7a" stroke-width="1.6" stroke-dasharray="4 3" stroke-linejoin="round" marker-end="url(#end-gray)"/>
+<path d="M 908,262 L 925,262 L 925,316 L 940,316" fill="none" stroke="#7a7a7a" stroke-width="1.6" stroke-dasharray="4 3" stroke-linejoin="round" marker-end="url(#end-gray)"/>
 <line x1="40" y1="790" x2="80" y2="790" stroke="#107c10" stroke-width="2.4" marker-end="url(#end-green)"/>
 <text x="92" y="794" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1b1b1b" text-anchor="start">Arc endpoints through the private endpoint</text>
 <line x1="410.25" y1="790" x2="450.25" y2="790" stroke="#0063b1" stroke-width="2.4" marker-end="url(#end-blue)"/>
